@@ -37,7 +37,9 @@ The Plugin also offers "Set" function for each Setting, which are working in Edi
 
 ## Monitor Utility
 ![MonitorImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Monitor.png?raw=true)<br>
-The Monitor utility allows to read and List Setting relevant Details of all installed Monitors of the Player's hardware, and also allows switching to specific Monitors at runtime.
+The Monitor utility allows to read and List Setting relevant Details of all installed Monitors of the Player's hardware, and also allows switching to specific Monitors at runtime.<br>
+Why the <code>(BDC)</code> in the function Name?<br>
+You maybe already use a different Plugin for switching/handling Displays in your Settings, which maybe concurrent with my functions, so I added a Suffix to avoid problems.
 
 ## Array Utility
 ![ArrayImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Array.png?raw=true)<br>
