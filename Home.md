@@ -13,6 +13,10 @@ After enabling, restart the Editor to activate it.<br><br>
 The Plugin offers functions to read and write the Project Settings, have a different Debug/Release Flow, and some tools for general purpose.<br>Following, I list all functions available.<br><br>
 ## Play-Mode Flow
 ![PlayModeImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_ModeFlow.png?raw=true)<br>
+Beside the PLAY Button of the Editor, you can select in what PlaymMode you want to start the Game.<br>
+According to that, the Plugin adds a Flowcontrol Function to either continue as Debug, or as Release play.<br>
+While in the Editor, you can select the Play-Mode, the packaged build will **ALWAYS** use the Release path and ignore Debug.<br>
+That way you can add Debugging stuff to your game, and leave it there, without the need to remove or cut on packaging.
 
 ## Project Settings
 ![projectImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Settings_Project.png?raw=true)<br>
