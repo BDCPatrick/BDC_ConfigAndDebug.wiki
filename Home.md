@@ -20,15 +20,26 @@ That way you can add Debugging stuff to your game, and leave it there, without t
 
 ## Project Settings
 ![projectImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Settings_Project.png?raw=true)<br>
+The Project Settings Functions do allow you to read out the placed Strings and Options of the Project Section of the ProjectSettings, at runtime.<br>
+Showing project title, version number or special texts from the Settings, those are the Nodes for this.<br>
+The Plugin also offers "Set" function for each Setting, which are working in Editor only. The use case is f.e. Editor Utility Widgets.
 
 ## Window Settings
 ![WindowImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Settings_Window.png?raw=true)<br>
+The Project Settings Functions do allow you to read out the placed Strings and Options of the Window and Game Viewport Section of the ProjectSettings, at runtime.<br>
+The Plugin also offers "Set" function for each Setting, which are working in Editor only. The use case is f.e. Editor Utility Widgets.
 
 ## Movie Settings
 ![MovieImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Settings_Movie.png?raw=true)<br>
+The Project Settings Functions do allow you to read out the Options of the Movie and Media of the ProjectSettings, at runtime.<br>
+Use case would be f.e. to show the player a "Skip" Icon, for when Videos are skippable.<br>
+The Plugin also offers "Set" function for each Setting, which are working in Editor only. The use case is f.e. Editor Utility Widgets.
 
 ## Monitor Utility
 ![MonitorImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Monitor.png?raw=true)<br>
+The Monitor utility allows to read and List Setting relevant Details of all installed Monitors of the Player's hardware, and also allows switching to specific Monitors at runtime.
 
 ## Array Utility
 ![ArrayImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Array.png?raw=true)<br>
+The Array utility is a work in progress Category and will be extended over time.<br>
+Right now, it offers two Nodes to Convert a 1D-Index to a Multidimensional-Index, and back.
