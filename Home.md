@@ -26,7 +26,7 @@ The Plugin also offers "Set" function for each Setting, which are working in Edi
 
 ## Window Settings
 ![WindowImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Settings_Window.png?raw=true)<br>
-The Project Settings Functions do allow you to read out the placed Strings and Options of the Window and Game Viewport Section of the ProjectSettings, at runtime.<br>
+The Project Settings Functions do allow you to read out the set Options of the Window and Game Viewport Section of the ProjectSettings, at runtime.<br>
 The Plugin also offers "Set" function for each Setting, which are working in Editor only. The use case is f.e. Editor Utility Widgets.
 
 ## Movie Settings
