@@ -40,6 +40,16 @@ The Plugin also offers "Set" function for each Setting, which are working in Edi
 The Monitor utility allows to read and List Setting relevant Details of all installed Monitors of the Player's hardware, and also allows switching to specific Monitors at runtime.<br>
 
 ## Array Utility
-![ArrayImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Array.png?raw=true)<br>
+### Index Dimension conversion
+![ArrayImageConvertIndex](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Array.png?raw=true)<br>
 The Array utility is a work in progress Category and will be extended over time.<br>
-Right now, it offers two Nodes to Convert a 1D-Index to a Multidimensional-Index, and back.
+Right now, it offers two Nodes to Convert a 1D-Index to a Multidimensional-Index, and back.<br>
+### Sorting Systems
+![ArrayImageSorting](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Array.png?raw=true)<br>
+• String-, Text- and Name-Arrays can be sorted alphabetically, reversed alphabetically, and even both by reversing the Gphys at all (starting from the back of the Str/txt/Nam)<br>
+• Int-, Int64- and Float-Arrays can be sorted in Order incremend, decrement, or in lexicographical order.<br>
+• Vector-, Vector2D-, IntPoint- and Margin-Arrays, can be ordered as Numbers, by their individual Fields.<br>
+    - X, Y, Z<br>
+    - X, Y<br>
+    - Left, Top, Right, Bottom<br>
+• Resolution Arrays of Format <code>1920x1080 wf</code>, no matter what resolution or modifier at the end, can also be sorted from highest to lowest, or reversed.
