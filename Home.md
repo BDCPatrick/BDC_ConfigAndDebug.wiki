@@ -46,8 +46,8 @@ The Array utility is a work in progress Category and will be extended over time.
 Right now, it offers two Nodes to Convert a 1D-Index to a Multidimensional-Index, and back.<br>
 ### Sorting Systems
 ![ArrayImageSorting](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_ArraySorting.png?raw=true)<br>
-• String-, Text- and Name-Arrays can be sorted alphabetically, reversed alphabetically, and even both by reversing the Gphys at all (starting from the back of the Str/txt/Nam)<br>
-• Int-, Int64- and Float-Arrays can be sorted in Order incremend, decrement, or in lexicographical order.<br>
+• String-, Text- and Name-Arrays can be sorted alphabetically, reversed alphabetically, and even both plus reversing each String, Text or Name as a whole(starting from the back of the Str/txt/Nam)<br>
+• Int-, Int64- and Float-Arrays can be sorted in Order increment, decrement, or in lexicographical order.<br>
 • Vector-, Vector2D-, IntPoint- and Margin-Arrays, can be ordered as Numbers, by their individual Fields.<br>
     - X, Y, Z<br>
     - X, Y<br>
