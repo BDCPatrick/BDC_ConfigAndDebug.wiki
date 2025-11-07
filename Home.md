@@ -13,10 +13,12 @@ After enabling, restart the Editor to activate it.<br><br>
 The Plugin offers functions to read and write the Project Settings, have a different Debug/Release Flow, and some tools for general purpose.<br>Following, I list all functions available.<br><br>
 ## Play-Mode Flow
 ![PlayModeImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_ModeFlow.png?raw=true)<br>
-Beside the PLAY Button of the Editor, you can select in what Play-Mode you want to start the Game.<br>
+Beside the PLAY Button of the Editor, you can select in what Play-Mode you want to start the Game.<br>You also can select a couple of GameplayTags here, to allow Filtered Nodes of the <code>GetCurrentPlaySetupFiltered</code> to run Debug only in specific cases.<br>
 According to that, the Plugin adds a Flowcontrol Function to either continue as Debug, or as Release play.<br>
 While in the Editor, you can select the Play-Mode, the packaged build will **ALWAYS** use the Release path and ignore Debug.<br>
-That way you can add Debugging stuff to your game, and leave it there, without the need to remove or cut on packaging.
+That way you can add Debugging stuff to your game, and leave it there, without the need to remove or cut on packaging.<br><br>
+• <code>GetCurrentPlaySetup</code> Fires "Release" when in Release Mode, and always in a packaged Game. "Debug" only fires in Editor Play and when Debug Mode is selected.<br>
+• <code>GetCurrentPlaySetupFiltered</code> As the unfiltered Version. But "Debug" is only fired, if all tags of the Selection in the Node, are active in the Selection beside the PLAY Button.
 
 ## Project Settings
 ![projectImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Settings_Project.png?raw=true)<br>
