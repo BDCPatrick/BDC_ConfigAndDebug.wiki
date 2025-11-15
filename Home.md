@@ -1,4 +1,5 @@
-Welcome to the BDC_ConfigAndDebug Documentation.<br><br>
+Welcome to the BDC_ConfigAndDebug Documentation.<br>
+![Thumbnail](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/BDC_Design_ConfigAndDebug_Thumb.png?raw=true)<br><br>
 # Installing the Plugin
 ## using C++
 To install the Plugin, clone the [Repository](https://github.com/BDCPatrick/BDC_ConfigAndDebug) into your project's Plugins Folder.<br> Rightlick your Project's <code>*.uproject</code> File and select <code>Generate Visual Studio Project Files</code>, to let the Build Scripts gather all Data.<br>Open the Solution file (<code>*.sln</code>) and compile the project.<br>
