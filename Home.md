@@ -99,5 +99,7 @@ When running the Game in Debug Mode, you can toggle an Overlay, which lists ALL 
 
 ## Color Picker Palette
 **Currently WiP**<br>
+[Image of Palette Settings]<br>
 You can define Colors and Palettes of Colors in the Project Settings.<br>
+[Image of Palette Picker]<br>
 Each Color Picker-Popup of the Editor will have the Colors Palettes attached to the Window, so you can use your predefined colors.
