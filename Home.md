@@ -57,4 +57,38 @@ Right now, it offers two Nodes to Convert a 1D-Index to a Multidimensional-Index
     - X, Y, Z<br>
     - X, Y<br>
     - Left, Top, Right, Bottom<br>
-• Resolution Arrays of Format <code>1920x1080 wf</code>, no matter what resolution or modifier at the end, can also be sorted from highest to lowest, or reversed.
+• Resolution Arrays of Format <code>1920x1080 wf</code>, no matter what resolution or modifier at the end, can also be sorted from highest to lowest, or reversed.<br>
+
+## String System
+[Image of String functions]<br>
+### String Advanced Check
+The <code>StringAdvancedCheck</code> Function is a more advanced "Contains".<br>
+It let's you check a string against:<br>
+* Has Substring (default "Contains")
+* Is Numeric
+* Is Alphabetical
+* Is Special
+* Is Alphabetical & Numeric
+* Is Alphabetical & Special
+* Is Numeric & Special
+* Is URL
+* Has Numeric
+* Has Alphabetic
+* Has Special
+* Has Uppercase
+* Has Lowercase
+
+### String Advanced Replace
+The <code>StringAdvancedReplace</code> Function is an advantage of the "Replace" function. It not only allows you to replace all occurences of a given Substring, but...<br>
+* All Ocurences
+* Only the first Occurence
+* Only the last Occurence
+* All Occurences, but skip the first X ones.
+
+### String Reverse
+<code>StringReverse</code>, let's you reverse a string as full, each word individual, or each sentence individual.<br>
+A sentence stops at a <code>.</code>(point), or a <code>;</code>(semicolon).
+
+### String Jiggle
+<code>StringJiggle</code> takes in the string and randomly exchanges the glyphs, but remains spaces, points and semicolons untouched.<br>
+You can jiggle a String in full, by sentence or by word.
