@@ -94,4 +94,10 @@ A sentence stops at a <code>.</code>(point), or a <code>;</code>(semicolon).
 You can jiggle a String in full, by sentence or by word.
 
 ## Runtime Debug Overlay
+[Image of Debug Overlay]
 When running the Game in Debug Mode, you can toggle an Overlay, which lists ALL "Call in Editor" Functions and Events of the Actors of the current level.<br>All these List Items are Buttons, which call the corresponding Event on click!.
+
+## Color Picker Palette
+**Currently WiP**<br>
+You can define Colors and Palettes of Colors in the Project Settings.<br>
+Each Color Picker-Popup of the Editor will have the Colors Palettes attached to the Window, so you can use your predefined colors.
