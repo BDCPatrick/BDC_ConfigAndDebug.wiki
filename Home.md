@@ -60,7 +60,7 @@ Right now, it offers two Nodes to Convert a 1D-Index to a Multidimensional-Index
 • Resolution Arrays of Format <code>1920x1080 wf</code>, no matter what resolution or modifier at the end, can also be sorted from highest to lowest, or reversed.<br>
 
 ## String System
-[Image of String functions]<br>
+![Image of String functions](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Strings.png?raw=true)<br>
 ### String Advanced Check
 The <code>StringAdvancedCheck</code> Function is a more advanced "Contains".<br>
 It let's you check a string against:<br>
@@ -94,5 +94,5 @@ A sentence stops at a <code>.</code>(point), or a <code>;</code>(semicolon).
 You can jiggle a String in full, by sentence or by word.
 
 ## Runtime Debug Overlay
-[Image of Debug Overlay]
+![Image of Debug Overlay](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Overlay.png?raw=true)<br>
 When running the Game in Debug Mode, you can toggle an Overlay, which lists ALL "Call in Editor" Functions and Events of the Actors of the current level.<br>All these List Items are Buttons, which call the corresponding Event on click!.
