@@ -9,6 +9,8 @@ Take the Plugin of your UE version from the [Releases Page](https://github.com/B
 Open the project and open the Plugins Manager.<br>
 Look for the <code>BDC Plugins</code> Section or search for "Config and Debug", to enable the Plugin.<br>
 After enabling, restart the Editor to activate it.<br><br>
+## FAB
+You can support my Work by buying the Plugin from Fab.com.<br>You then can download the Plugin through your Fab library.<br>The Library Version is the same as the latest of the [Releases Page](https://github.com/BDCPatrick/BDC_ConfigAndDebug/releases).<br><br>
 # The Functions and Tools
 ![OverviewImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebugOverview.png?raw=true)<br>
 The Plugin offers functions to read and write the Project Settings, have a different Debug/Release Flow, and some tools for general purpose.<br>Following, I list all functions available.<br><br>
