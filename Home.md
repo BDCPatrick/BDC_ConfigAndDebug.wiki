@@ -92,3 +92,6 @@ A sentence stops at a <code>.</code>(point), or a <code>;</code>(semicolon).
 ### String Jiggle
 <code>StringJiggle</code> takes in the string and randomly exchanges the glyphs, but remains spaces, points and semicolons untouched.<br>
 You can jiggle a String in full, by sentence or by word.
+
+## Runtime Debug Overlay
+When running the Game in Debug Mode, you can toggle an Overlay, which lists ALL "Call in Editor" Functions and Events of the Actors of the current level.<br>All these List Items are Buttons, which call the corresponding Event on click!.
