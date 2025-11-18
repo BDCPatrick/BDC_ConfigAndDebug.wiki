@@ -20,8 +20,7 @@ Beside the PLAY Button of the Editor, you can select in what Play-Mode you want 
 According to that, the Plugin adds a Flowcontrol Function to either continue as Debug, or as Release play.<br>
 While in the Editor, you can select the Play-Mode, the packaged build will **ALWAYS** use the Release path and ignore Debug.<br>
 That way you can add Debugging stuff to your game, and leave it there, without the need to remove or cut on packaging.<br><br>
-• <code>GetCurrentPlaySetup</code> Fires "Release" when in Release Mode, and always in a packaged Game. "Debug" only fires in Editor Play and when Debug Mode is selected.<br>
-• <code>GetCurrentPlaySetupFiltered</code> As the unfiltered Version. But "Debug" is only fired, if all tags of the Selection in the Node, are active in the Selection beside the PLAY Button.
+• <code>GetPlaySetup</code> Fires "Release" when in Release Mode, and always in a packaged Game. "Debug" only fires in Editor Play and when Debug Mode is selected.<br>If set GameplayTags before playing, you can switch on those tags to filter the output, only debugging specific tagged plays.
 
 ## Project Settings
 ![projectImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Settings_Project.png?raw=true)<br>
