@@ -41,7 +41,7 @@ The Plugin also offers "Set" function for each Setting, which are working in Edi
 
 ## Monitor Utility
 ![MonitorImage](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Monitor.png?raw=true)<br>
-The Monitor utility allows to read and List Setting relevant Details of all installed Monitors of the Player's hardware, and also allows switching to specific Monitors at runtime.<br>
+The Monitor utility allows to read and List Setting relevant Details of all installed Monitors of the Player's hardware, Get Resolutions fitting the Hardwares, and also allows switching to specific Monitors at runtime.<br>
 
 ## Array Utility
 ### Index Dimension conversion
