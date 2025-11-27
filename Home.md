@@ -62,7 +62,7 @@ Right now, it offers two Nodes to Convert a 1D-Index to a Multidimensional-Index
 ![Image of String functions](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Strings.png?raw=true)<br>
 ### String Advanced Check
 The <code>StringAdvancedCheck</code> Function is a more advanced "Contains".<br>
-It let's you check a string against:<br>
+It lets you check a string against:<br>
 * Has Substring (default "Contains")
 * Is Numeric
 * Is Alphabetical
@@ -79,13 +79,13 @@ It let's you check a string against:<br>
 
 ### String Advanced Replace
 The <code>StringAdvancedReplace</code> Function is an advantage of the "Replace" function. It not only allows you to replace all occurences of a given Substring, but...<br>
-* All Ocurences
-* Only the first Occurence
-* Only the last Occurence
-* All Occurences, but skip the first X ones.
+* All Occurrences
+* Only the first Occurrence
+* Only the last Occurrence
+* All Occurrences, but skip the first X ones.
 
 ### String Reverse
-<code>StringReverse</code>, let's you reverse a string as full, each word individual, or each sentence individual.<br>
+<code>StringReverse</code>, lets you reverse a string as full, each word individual, or each sentence individual.<br>
 A sentence stops at a <code>.</code>(point), or a <code>;</code>(semicolon).
 
 ### String Jiggle
@@ -95,3 +95,5 @@ You can jiggle a String in full, by sentence or by word.
 ## Runtime Debug Overlay
 ![Image of Debug Overlay](https://github.com/BDCPatrick/BDC_ConfigAndDebug/blob/main/Resources/ConfigAndDebug_Overlay.png?raw=true)<br>
 When running the Game in Debug Mode, you can toggle an Overlay, which lists ALL "Call in Editor" Functions and Events of the Actors of the current level.<br>All these List Items are Buttons, which call the corresponding Event on click!.
+
+You can define the Key to toggle the Overlay in the Project Settings.
